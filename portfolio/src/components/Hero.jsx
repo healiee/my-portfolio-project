@@ -40,13 +40,13 @@ export default function Hero() {
         <a href={'https://github.com/healiee'} target="_blank" rel="noreferrer" title="GitHub" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
           <FaGithub />
         </a>
-        <a href={'https://' + 'linkedin.com'} target="_blank" rel="noreferrer" title="LinkedIn" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
+        <a href={'https://www.linkedin.com/in/raj-samanta-/'} target="_blank" rel="noreferrer" title="LinkedIn" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
           <FaLinkedin />
         </a>
-        <a href={'https://' + 'instagram.com'} target="_blank" rel="noreferrer" title="Instagram" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
+        <a href={'https://www.instagram.com/shhhh_raj/'} target="_blank" rel="noreferrer" title="Instagram" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
           <FaInstagram />
         </a>
-        <a href={'https://' + 'twitter.com'} target="_blank" rel="noreferrer" title="Twitter / X" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
+        <a href={'https://x.com/Healie_777'} target="_blank" rel="noreferrer" title="Twitter / X" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
           <FaTwitter />
         </a>
         <a href="mailto:rajsamanta124@gmail.com" title="Email Me" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>

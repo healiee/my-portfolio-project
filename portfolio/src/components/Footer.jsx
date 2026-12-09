@@ -13,13 +13,13 @@ export default function Footer() {
         <a href={'https://github.com/healiee'} target="_blank" rel="noreferrer" title="GitHub">
           <FaGithub />
         </a>
-        <a href={'https://' + 'linkedin.com'} target="_blank" rel="noreferrer" title="LinkedIn">
+        <a href={'https://www.linkedin.com/in/raj-samanta-/'} target="_blank" rel="noreferrer" title="LinkedIn">
           <FaLinkedin />
         </a>
-        <a href={'https://' + 'instagram.com'} target="_blank" rel="noreferrer" title="Instagram">
+        <a href={'https://www.instagram.com/shhhh_raj/'} target="_blank" rel="noreferrer" title="Instagram">
           <FaInstagram />
         </a>
-        <a href={'https://' + 'twitter.com'} target="_blank" rel="noreferrer" title="Twitter / X">
+        <a href={'https://x.com/Healie_777'} target="_blank" rel="noreferrer" title="Twitter / X">
           <FaTwitter />
         </a>
         <a href="mailto:rajsamanta124@gmail.com" title="Email Me">
