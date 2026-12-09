@@ -37,8 +37,7 @@ export default function Hero() {
         }}>
           View My Work <FaArrowRight />
         </a>
-
-        <a href={'https://' + 'https://github.com'} target="_blank" rel="noreferrer" title="GitHub" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
+        <a href={'https://github.com/healiee'} target="_blank" rel="noreferrer" title="GitHub" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
           <FaGithub />
         </a>
         <a href={'https://' + 'linkedin.com'} target="_blank" rel="noreferrer" title="LinkedIn" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>

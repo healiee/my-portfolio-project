@@ -10,7 +10,7 @@ export default function Footer() {
       color: '#94a3b8'
     }}>
       <div style={{ display: 'flex', justifyContent: 'center', gap: '1.4rem', fontSize: '1.35rem', marginBottom: '1rem' }}>
-        <a href={'https://' + 'https://github.com'} target="_blank" rel="noreferrer" title="GitHub">
+        <a href={'https://github.com/healiee'} target="_blank" rel="noreferrer" title="GitHub">
           <FaGithub />
         </a>
         <a href={'https://' + 'linkedin.com'} target="_blank" rel="noreferrer" title="LinkedIn">
