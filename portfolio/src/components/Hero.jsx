@@ -15,7 +15,7 @@ export default function Hero() {
         Hi, my name is
       </p>
       <h1 style={{ fontSize: '3.5rem', fontWeight: '700', lineHeight: '1.1', marginBottom: '1rem' }}>
-        Raj Samanta
+        Raj Samanta.
       </h1>
       <h2 style={{ fontSize: '2.2rem', fontWeight: '600', color: '#94a3b8', marginBottom: '1.5rem' }}>
         I build modern web applications.
@@ -24,7 +24,7 @@ export default function Hero() {
         I’m a developer passionate about creating clean, responsive, and user-friendly websites using React and Node.js.
       </p>
 
-      <div style={{ display: 'flex', alignItems: 'center', gap: '1.2rem' }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '1.2rem', flexWrap: 'wrap' }}>
         <a href="#projects" style={{
           display: 'inline-flex',
           alignItems: 'center',
@@ -38,23 +38,21 @@ export default function Hero() {
           View My Work <FaArrowRight />
         </a>
 
-        <a href="https://github.com" target="_blank" rel="noreferrer" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
+        <a href={'https://' + 'https://github.com'} target="_blank" rel="noreferrer" title="GitHub" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
           <FaGithub />
         </a>
-        <a href="https://linkedin.com" target="_blank" rel="noreferrer" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
+        <a href={'https://' + 'linkedin.com'} target="_blank" rel="noreferrer" title="LinkedIn" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
           <FaLinkedin />
         </a>
-        <a href="https://instagram.com" target="_blank" rel="noreferrer" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
-  <FaInstagram />
-</a>
-
-<a href="https://twitter.com" target="_blank" rel="noreferrer" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
-  <FaTwitter />
-</a>
-
-<a href="mailto:your.email@gmail.com" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
-  <FaEnvelope />
-</a>
+        <a href={'https://' + 'instagram.com'} target="_blank" rel="noreferrer" title="Instagram" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
+          <FaInstagram />
+        </a>
+        <a href={'https://' + 'twitter.com'} target="_blank" rel="noreferrer" title="Twitter / X" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
+          <FaTwitter />
+        </a>
+        <a href="mailto:rajsamanta124@gmail.com" title="Email Me" style={{ fontSize: '1.6rem', color: '#cbd5e1' }}>
+          <FaEnvelope />
+        </a>
       </div>
     </section>
   );

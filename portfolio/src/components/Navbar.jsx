@@ -15,7 +15,7 @@ export default function Navbar() {
     }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontWeight: '700', fontSize: '1.25rem', color: '#38bdf8' }}>
         <FaCode />
-        <span>X</span>
+        <span>Raj Samanta</span>
       </div>
 
       <div style={{ display: 'flex', gap: '2rem', fontSize: '0.95rem', color: '#cbd5e1' }}>
